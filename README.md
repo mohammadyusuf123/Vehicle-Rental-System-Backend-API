@@ -27,19 +27,6 @@ Role System – Admin & Customer access levels
 | **bcrypt**               | Password hashing              |
 | **jsonwebtoken (JWT)**   | Authentication                |
 
-📂 Project Structure:
-src/
-│── controllers/ # Route controllers
-│── routes/ # API route files
-│── middleware/ # Auth & role middlewares
-│── models/ # Database queries/models
-│── utils/ # Helpers / validators
-│── app.ts # App entry
-│
-package.json
-tsconfig.json
-README.md
-
 🔐 Authentication API:
 
 | Method   | Endpoint              | Access | Description             |

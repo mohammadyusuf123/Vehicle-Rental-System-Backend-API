@@ -14,7 +14,7 @@ router.post('/bookings', authMiddleware('customer', 'admin'), bookingController.
 router.get('/bookings',authMiddleware('customer', 'admin'), bookingController.getAllBookings);
 
 // Update booking
-router.put('/bookings/:id', authMiddleware('customer', 'admin'), bookingController.updateBookingController);
+router.put('/bookings/:bookingId', authMiddleware('customer', 'admin'), bookingController.updateBookingController);
 
 const bookingRoutes = router;
 export default bookingRoutes;

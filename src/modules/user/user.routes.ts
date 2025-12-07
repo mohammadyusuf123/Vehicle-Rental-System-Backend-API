@@ -9,14 +9,14 @@ const router=Router()
 router.get("/users",authMiddleware("admin"),userController.getAllUsers)
 
 //get user by id
-router.get("/users/:id",userController.getUserById)
+router.get("/users/:userId",userController.getUserById)
 
 //delete user
-router.delete("/users/:id",authMiddleware("admin"),userController.deleteUser)
+router.delete("/users/:userId",authMiddleware("admin"),userController.deleteUser)
 
 //update user
 
-router.put("/users/:id",authMiddleware('admin','customer'),userController.updateUser)
+router.put("/users/:userId",authMiddleware('admin','customer'),userController.updateUser)
 
 
 
